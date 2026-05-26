@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadmap de Carreira: De Desenvolvedor Executor a Tech Lead / Engenheiro Front-End</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              dark: '#0B0F19',
+              card: '#131926',
+              border: '#1E293B',
+              accent: '#3B82F6',
+              purple: '#8B5CF6',
+              cyan: '#06B6D4',
+              highlight: '#F43F5E'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #05070B;
+      color: #E2E8F0;
+    }
+    .text-gradient-purple-cyan {
+      background: linear-gradient(135deg, #3B82F6 0%, #8B5CF6 50%, #06B6D4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .text-gradient-fire {
+      background: linear-gradient(135deg, #F43F5E 0%, #EF4444 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .border-gradient {
+      border-image: linear-gradient(to right, #3B82F6, #8B5CF6, #06B6D4) 1;
+    }
+    .glow-cyan {
+      box-shadow: 0 0 30px rgba(6, 182, 212, 0.15);
+    }
+    .glow-purple {
+      box-shadow: 0 0 40px rgba(139, 92, 246, 0.2);
+    }
+    /* Estilo da barra de progresso */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0F19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1E293B;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3B82F6;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased overflow-x-hidden selection:bg-brand-purple selection:text-white">
+
+  <!-- Barra de Leitura / Progresso da página -->
+  <div id="progress-bar" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-blue-500 via-purple-500 to-cyan-400 z-50 transition-all duration-100" style="width: 0%"></div>
+
+  <!-- Cabeçalho de Navegação -->
+  <header class="fixed top-0 w-full bg-brand-dark/80 backdrop-blur-md border-b border-brand-border/60 z-40 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center space-x-3">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-accent to-brand-purple flex items-center justify-center font-bold text-white shadow-lg shadow-brand-purple/20">
+          I
+        </div>
+        <span class="font-mono text-sm tracking-wider font-bold text-slate-200">INFNET <span class="text-brand-cyan">MIT</span></span>
+      </div>
+      <nav class="hidden md:flex space-x-6 text-xs uppercase tracking-widest font-mono text-slate-400">
+        <a href="#introducao" class="hover:text-brand-cyan transition-colors">A Linha Vermelha</a>
+        <a href="#comparativo" class="hover:text-brand-cyan transition-colors">Elite vs Executor</a>
+        <a href="#roadmap" class="hover:text-brand-cyan transition-colors">O Roadmap</a>
+        <a href="#cargos" class="hover:text-brand-cyan transition-colors">Cargos</a>
+        <a href="#impacto" class="hover:text-brand-cyan transition-colors">O Futuro</a>
+      </nav>
+      <div>
+        <a href="#cta" class="inline-flex items-center px-4 py-2 rounded-full text-xs font-mono font-bold uppercase bg-brand-accent/10 border border-brand-accent/50 text-brand-cyan hover:bg-brand-accent/20 transition-all duration-300">
+          Acelerar Carreira
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. CAPA -->
+  <section class="relative min-h-screen pt-20 flex items-center justify-center overflow-hidden bg-radial from-brand-dark via-black to-black">
+    <!-- Grelha decorativa de fundo -->
+    <div class="absolute inset-0 bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:24px_24px] opacity-20 pointer-events-none"></div>
+    
+    <!-- Efeitos de luz neon difusa -->
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-accent/10 rounded-full filter blur-[100px] pointer-events-none animate-pulse"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-brand-purple/10 rounded-full filter blur-[120px] pointer-events-none animate-pulse" style="animation-delay: 2s;"></div>
+    
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 text-center z-10">
+      <!-- Tag Premium -->
+      <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-slate-900/80 border border-slate-800 text-xs font-mono text-brand-cyan mb-8 uppercase tracking-widest animate-bounce">
+        <span class="flex h-2 w-2 relative">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-cyan opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-cyan"></span>
+        </span>
+        <span>Guia Estratégico Exclusivo</span>
+      </div>
+
+      <!-- Título Principal -->
+      <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-white mb-6 leading-tight">
+        Roadmap de Carreira:<br>
+        <span class="text-gradient-purple-cyan font-black drop-shadow-sm">De Executor a Tech Lead / Engenheiro Front-End</span>
+      </h1>
+
+      <!-- Subtítulo -->
+      <p class="max-w-3xl mx-auto text-base sm:text-xl text-slate-400 mb-10 leading-relaxed font-sans">
+        O mapa estratégico de posicionamento e competências para deixar o código básico para trás e ocupar os cargos mais altos (e mais bem pagos) do mercado global de tecnologia.
+      </p>
+
+      <!-- Painel Visual de Evolução -->
+      <div class="relative max-w-4xl mx-auto p-4 sm:p-6 rounded-2xl bg-brand-card/60 border border-slate-800 backdrop-blur-md shadow-2xl mb-12">
+        <!-- Barra superior simulando um editor de código -->
+        <div class="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
+          <div class="flex items-center space-x-2">
+            <span class="w-3 h-3 rounded-full bg-red-500/80 inline-block"></span>
+            <span class="w-3 h-3 rounded-full bg-yellow-500/80 inline-block"></span>
+            <span class="w-3 h-3 rounded-full bg-green-500/80 inline-block"></span>
+            <span class="text-xs font-mono text-slate-500 ml-2">career_roadmap_intelligence.ts</span>
+          </div>
+          <div class="text-xs font-mono text-brand-purple font-semibold">STATUS: ALTAMENTE COMPILÁVEL</div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+          <div class="p-4 rounded-xl bg-slate-950/50 border border-slate-800/80">
+            <div class="text-xs font-mono text-slate-500 uppercase tracking-wider mb-1">Ponto de Partida</div>
+            <div class="text-lg font-bold text-slate-300">Desenvolvedor Executor</div>
+            <div class="text-xs text-brand-highlight/80 font-mono mt-1 flex items-center">
+              <span>Nível Operacional</span>
+            </div>
+            <div class="mt-3 w-full bg-slate-800 h-1 rounded-full overflow-hidden">
+              <div class="bg-brand-highlight h-full" style="width: 30%"></div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-950/50 border border-slate-800/80 relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-24 h-24 bg-brand-purple/10 rounded-full blur-xl"></div>
+            <div class="text-xs font-mono text-slate-500 uppercase tracking-wider mb-1">Aceleração Estratégica</div>
+            <div class="text-lg font-bold text-brand-cyan">Engenheiro Front-End</div>
+            <div class="text-xs text-brand-cyan font-mono mt-1">Alta Escala & Performance</div>
+            <div class="mt-3 w-full bg-slate-800 h-1 rounded-full overflow-hidden">
+              <div class="bg-brand-cyan h-full" style="width: 75%"></div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-950/50 border border-slate-800/80 relative overflow-hidden">
+            <div class="absolute -top-12 -right-12 w-24 h-24 bg-brand-accent/20 rounded-full blur-xl"></div>
+            <div class="text-xs font-mono text-slate-500 uppercase tracking-wider mb-1">Destino Elite</div>
+            <div class="text-lg font-bold text-brand-purple">Tech Lead / Especialista</div>
+            <div class="text-xs text-brand-purple font-mono mt-1">Liderança, IA & Arquitetura</div>
+            <div class="mt-3 w-full bg-slate-800 h-1 rounded-full overflow-hidden">
+              <div class="bg-brand-purple h-full" style="width: 100%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Indicador para Deslocamento -->
+      <div class="flex flex-col items-center justify-center space-y-2">
+        <a href="#introducao" class="inline-flex items-center justify-center p-3 rounded-full bg-slate-900 border border-slate-800 text-slate-400 hover:text-white hover:border-brand-purple transition-all duration-300">
+          <svg class="w-6 h-6 animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+          </svg>
+        </a>
+        <span class="text-xs font-mono text-slate-500 uppercase tracking-widest">Desloque para iniciar o diagnóstico</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. INTRODUÇÃO -->
+  <section id="introducao" class="py-24 relative border-t border-slate-900 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Texto de Enquadramento -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-red-950/50 border border-red-900/40 text-xs font-mono text-brand-highlight uppercase tracking-wider">
+            <span>Diagnóstico do Mercado</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-white font-sans">
+            A Linha Vermelha do Mercado de Tecnologia: <br>
+            <span class="text-brand-highlight">A comoditização do código bruto.</span>
+          </h2>
+          <p class="text-slate-300 leading-relaxed text-base sm:text-lg">
+            Existe uma linha invisível no mercado que divide os profissionais de tecnologia em dois grupos muito distintos: de um lado, os <span class="text-white font-semibold underline decoration-brand-highlight">executores limitados</span>; do outro, os <span class="text-brand-cyan font-semibold">engenheiros e líderes estratégicos</span>.
+          </p>
+          <p class="text-slate-400 leading-relaxed text-sm sm:text-base">
+            Se a sua rotina atual se resume a abrir o editor de código, esperar que uma tarefa chegue detalhada pela equipa de produto, transformar um layout em HTML/CSS e ajustar funções básicas em React ou Vue, encontra-se na zona de risco do "executor". Com a maturidade das ferramentas de <span class="text-brand-purple font-semibold">Inteligência Artificial</span>, a geração de código bruto tornou-se uma commodity.
+          </p>
+          <div class="p-4 rounded-lg bg-slate-900 border-l-4 border-brand-purple">
+            <p class="text-xs font-mono text-slate-400">
+              <span class="text-brand-purple font-bold">Mercado Atual:</span> As empresas já não querem pagar salários altos apenas a quem digita código gerável por IA em segundos. Elas disputam ferozmente profissionais que projetam arquiteturas, garantem performance e lideram equipas.
+            </p>
+          </div>
+        </div>
+
+        <!-- Pirâmide de Senioridade e Métricas -->
+        <div class="lg:col-span-5 relative">
+          <div class="p-6 rounded-2xl bg-brand-card border border-brand-border glow-purple">
+            <h3 class="font-mono text-xs uppercase tracking-wider text-slate-400 mb-6 flex items-center justify-between">
+              <span>PIRÂMIDE DE VALORIZAÇÃO TECH</span>
+              <span class="text-brand-cyan">2026</span>
+            </h3>
+
+            <!-- Pirâmide Estrutural -->
+            <div class="space-y-3">
+              <!-- Nível Elite -->
+              <div class="relative p-3 rounded-lg bg-brand-purple/20 border border-brand-purple/40 hover:bg-brand-purple/30 transition-all duration-300">
+                <div class="flex justify-between items-center">
+                  <span class="text-xs font-mono font-bold text-white uppercase">NÍVEL 03: ELITE ESTRATÉGICA</span>
+                  <span class="text-xs font-mono font-extrabold text-brand-purple">R$ 15k - R$ 25k+</span>
+                </div>
+                <div class="text-[10px] text-slate-300 mt-1">Tech Leads, Arquitetos, Engenheiros Front-End com IA</div>
+                <div class="mt-2 w-full bg-slate-950 h-1.5 rounded-full overflow-hidden">
+                  <div class="bg-brand-purple h-full" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <!-- Nível Especialistas -->
+              <div class="relative p-3 rounded-lg bg-brand-accent/10 border border-brand-accent/30 hover:bg-brand-accent/20 transition-all duration-300">
+                <div class="flex justify-between items-center">
+                  <span class="text-xs font-mono font-bold text-white uppercase">NÍVEL 02: ENGENHEIROS DE PRODUÇÃO</span>
+                  <span class="text-xs font-mono font-semibold text-brand-cyan">R$ 10k - R$ 15k</span>
+                </div>
+                <div class="text-[10px] text-slate-300 mt-1">Especialistas em Performance, Web App Architects</div>
+                <div class="mt-2 w-full bg-slate-950 h-1.5 rounded-full overflow-hidden">
+                  <div class="bg-brand-cyan h-full" style="width: 70%"></div>
+                </div>
+              </div>
+
+              <!-- Nível Operacional -->
+              <div class="relative p-3 rounded-lg bg-red-950/20 border border-brand-highlight/30 hover:bg-red-950/30 transition-all duration-300 opacity-60">
+                <div class="flex justify-between items-center">
+                  <span class="text-xs font-mono font-bold text-slate-400 uppercase">NÍVEL 01: EXECUTORES DE CÓDIGO</span>
+                  <span class="text-xs font-mono text-brand-highlight">R$ 4k - R$ 8k</span>
+                </div>
+                <div class="text-[10px] text-slate-400 mt-1">Conversores de Figma, Desenvolvedores Básicos de Framework</div>
+                <div class="mt-2 w-full bg-slate-950 h-1.5 rounded-full overflow-hidden">
+                  <div class="bg-brand-highlight h-full" style="width: 30%"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-slate-800 text-center">
+              <p class="text-xs text-slate-500 font-mono">
+                Relação Crítica: <span class="text-brand-highlight font-bold">Alta Dependência de IA</span> = Baixo Valor Percebido.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. COMPARATIVO CENTRAL -->
+  <section id="comparativo" class="py-24 relative border-t border-slate-900 bg-brand-dark overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
+          Executor <span class="text-slate-500">vs</span> <span class="text-gradient-purple-cyan">Engenheiro Front-End Elite</span>
+        </h2>
+        <p class="text-slate-400 mt-4 text-sm sm:text-base">
+          O mercado já não valoriza o mero tempo de experiência linear, mas sim a amplitude da sua visão de arquitetura. Onde se enquadra hoje?
+        </p>
+      </div>
+
+      <!-- Tabela Premium Responsiva -->
+      <div class="overflow-x-auto rounded-2xl border border-slate-800 bg-slate-950/50 backdrop-blur shadow-2xl">
+        <table class="w-full text-left border-collapse min-w-[700px]">
+          <thead>
+            <tr class="border-b border-slate-800 bg-slate-900/50">
+              <th class="p-5 font-mono text-xs uppercase text-slate-400 tracking-wider">Pilar de Competência</th>
+              <th class="p-5 font-mono text-xs uppercase text-brand-highlight tracking-wider bg-red-950/10 border-r border-slate-800/80">O Desenvolvedor Executor (Operacional)</th>
+              <th class="p-5 font-mono text-xs uppercase text-brand-cyan tracking-wider bg-brand-cyan/5">O Engenheiro Front-End Elite (Estratégico)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/60 text-sm">
+            
+            <tr class="hover:bg-slate-900/20 transition-colors">
+              <td class="p-5 font-semibold text-white">Domínio Tecnológico</td>
+              <td class="p-5 text-slate-400 bg-red-950/5 border-r border-slate-800/80">Domina apenas uma ferramenta específica e fica dependente dela. Se a stack muda, ele para.</td>
+              <td class="p-5 text-slate-200 bg-brand-cyan/5 font-medium">Compreende a fundo os fundamentos de engenharia e navega facilmente entre React, Next.js, Angular e Vue.</td>
+            </tr>
+
+            <tr class="hover:bg-slate-900/20 transition-colors">
+              <td class="p-5 font-semibold text-white">TypeScript & Contratos</td>
+              <td class="p-5 text-slate-400 bg-red-950/5 border-r border-slate-800/80">Usa "any" para silenciar erros de compilação ou desenha tipagens muito superficiais.</td>
+              <td class="p-5 text-slate-200 bg-brand-cyan/5 font-medium">Modela interfaces robustas, contratos de API consistentes e componentes genéricos de alta reutilização.</td>
+            </tr>
+
+            <tr class="hover:bg-slate-900/20 transition-colors">
+              <td class="p-5 font-semibold text-white">Performance Web (WPO)</td>
+              <td class="p-5 text-slate-400 bg-red-950/5 border-r border-slate-800/80">Desvaloriza métricas de velocidade e UX. Reduz apenas o tamanho de algumas imagens.</td>
+              <td class="p-5 text-slate-200 bg-brand-cyan/5 font-medium">Domina Core Web Vitals, técnicas de renderização avançada (RSC, SSR, ISR, Caching) e infraestrutura na Edge.</td>
+            </tr>
+
+            <tr class="hover:bg-slate-900/20 transition-colors">
+              <td class="p-5 font-semibold text-white">Ciclo de Distribuição (CI/CD)</td>
+              <td class="p-5 text-slate-400 bg-red-950/5 border-r border-slate-800/80">Desconhece o fluxo que ocorre após o "git push". Receia introduzir falhas em produção.</td>
+              <td class="p-5 text-slate-200 bg-brand-cyan/5 font-medium">Desenha fluxos de CI/CD automatizados, testes de integração contínuos e publicações modulares robustas.</td>
+            </tr>
+
+            <tr class="hover:bg-slate-900/20 transition-colors">
+              <td class="p-5 font-semibold text-white">Relação com UX e IA</td>
+              <td class="p-5 text-slate-400 bg-red-950/5 border-r border-slate-800/80">Apenas implementa o ecrã desenhado pelo designer, sem avaliar a experiência prática do utilizador.</td>
+              <td class="p-5 text-slate-200 bg-brand-cyan/5 font-medium">Emprega a IA analiticamente para validação rápida, criando Design Systems acessíveis e focados no utilizador.</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. ROADMAP DE EVOLUÇÃO -->
+  <section id="roadmap" class="py-24 relative border-t border-slate-900 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-20">
+        <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-cyan/10 border border-brand-cyan/30 text-xs font-mono text-brand-cyan uppercase tracking-wider mb-4">
+          <span>O Caminho do Topo</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
+          O Roadmap de 4 Passos para Alcançar os Altos Cargos
+        </h2>
+        <p class="text-slate-400 mt-4 text-sm sm:text-base">
+          Mapeamos com detalhe as competências necessárias para que se afaste definitivamente do código elementar.
+        </p>
+      </div>
+
+      <!-- Timeline de Alta Performance -->
+      <div class="relative border-l border-slate-800 ml-4 md:ml-32 space-y-16">
+        
+        <!-- PASSO 1 -->
+        <div class="relative pl-8 sm:pl-12 group">
+          <!-- Marcador numérico -->
+          <span class="absolute -left-[17px] top-1.5 flex h-8 w-8 items-center justify-center rounded-full bg-slate-900 border-2 border-slate-700 text-xs font-mono font-bold text-slate-400 group-hover:border-brand-cyan group-hover:text-brand-cyan transition-all duration-300">
+            1
+          </span>
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-brand-card/30 p-6 sm:p-8 rounded-2xl border border-slate-800/80 hover:border-brand-cyan/40 transition-all duration-300">
+            <!-- Texto Descritivo -->
+            <div class="lg:col-span-8 space-y-4">
+              <div class="text-xs font-mono text-brand-cyan uppercase tracking-wider">Fase de Fundação Sólida</div>
+              <h3 class="text-2xl font-bold text-white">Arquitetura e Previsibilidade</h3>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                A sustentabilidade de uma aplicação corporativa exige tipagem estrita e padrões de desenho para controlo de estados complexos. Deve assegurar a saúde técnica antes de escalar.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-4 pt-2">
+                <div>
+                  <h4 class="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">Competências Principais</h4>
+                  <ul class="space-y-1 text-xs text-slate-300 font-mono">
+                    <li class="flex items-center space-x-1.5">
+                      <span class="text-brand-cyan">✓</span> <span>TS Avançado (Generics & Mapped Types)</span>
+                    </li>
+                    <li class="flex items-center space-x-1.5">
+                      <span class="text-brand-cyan">✓</span> <span>Gestão de Estado Escalável</span>
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">Tecnologias-Chave</h4>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">TypeScript</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">Pinia/Zustand</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">RxJS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Métricas financeiras e de carreira -->
+            <div class="lg:col-span-4 bg-slate-950/80 p-5 rounded-xl border border-slate-800 flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] font-mono text-slate-500 uppercase">Impacto Salarial Estimado</span>
+                <div class="text-xl font-mono font-bold text-white mt-1">R$ 9.000 a R$ 12.000</div>
+              </div>
+              <div class="mt-4 pt-4 border-t border-slate-850">
+                <span class="text-[10px] font-mono text-slate-500 uppercase">Nível Profissional</span>
+                <div class="text-sm font-semibold text-brand-cyan mt-1">Pleno / Sênior Técnico</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASSO 2 -->
+        <div class="relative pl-8 sm:pl-12 group">
+          <span class="absolute -left-[17px] top-1.5 flex h-8 w-8 items-center justify-center rounded-full bg-slate-900 border-2 border-slate-700 text-xs font-mono font-bold text-slate-400 group-hover:border-brand-purple group-hover:text-brand-purple transition-all duration-300">
+            2
+          </span>
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-brand-card/30 p-6 sm:p-8 rounded-2xl border border-slate-800/80 hover:border-brand-purple/40 transition-all duration-300">
+            <!-- Texto Descritivo -->
+            <div class="lg:col-span-8 space-y-4">
+              <div class="text-xs font-mono text-brand-purple uppercase tracking-wider">Fase de Autonomia Tecnológica</div>
+              <h3 class="text-2xl font-bold text-white">Visão Híbrida e Full-Stack Moderno</h3>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                As bibliotecas mudam constantemente, mas os fundamentos da distribuição de rede e renderização permanecem. Domine abordagens que equilibram dinamicamente a entrega de cada byte.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-4 pt-2">
+                <div>
+                  <h4 class="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">Competências Principais</h4>
+                  <ul class="space-y-1 text-xs text-slate-300 font-mono">
+                    <li class="flex items-center space-x-1.5">
+                      <span class="text-brand-purple">✓</span> <span>Server Components (RSC)</span>
+                    </li>
+                    <li class="flex items-center space-x-1.5">
+                      <span class="text-brand-purple">✓</span> <span>SSR / SSG / ISR Híbrido</span>
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">Tecnologias-Chave</h4>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">Next.js App Router</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">Angular</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">Vue 3 API</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Métricas -->
+            <div class="lg:col-span-4 bg-slate-950/80 p-5 rounded-xl border border-slate-800 flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] font-mono text-slate-500 uppercase">Impacto Salarial Estimado</span>
+                <div class="text-xl font-mono font-bold text-white mt-1">R$ 12.000 a R$ 16.000</div>
+              </div>
+              <div class="mt-4 pt-4 border-t border-slate-850">
+                <span class="text-[10px] font-mono text-slate-500 uppercase">Nível Profissional</span>
+                <div class="text-sm font-semibold text-brand-purple mt-1">Sênior de Elite / Tech Specialist</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASSO 3 -->
+        <div class="relative pl-8 sm:pl-12 group">
+          <span class="absolute -left-[17px] top-1.5 flex h-8 w-8 items-center justify-center rounded-full bg-slate-900 border-2 border-slate-700 text-xs font-mono font-bold text-slate-400 group-hover:border-brand-accent group-hover:text-brand-accent transition-all duration-300">
+            3
+          </span>
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-brand-card/30 p-6 sm:p-8 rounded-2xl border border-slate-800/80 hover:border-brand-accent/40 transition-all duration-300">
+            <!-- Texto Descritivo -->
+            <div class="lg:col-span-8 space-y-4">
+              <div class="text-xs font-mono text-brand-accent uppercase tracking-wider">Fase de Produção de Alta Escala</div>
+              <h3 class="text-2xl font-bold text-white">Mentalidade de Engenharia de Produção</h3>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Código modular sem performance final não gera retorno. É vital dominar infraestrutura, monitorização e automatização de publicações frequentes e seguras.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-4 pt-2">
+                <div>
+                  <h4 class="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">Competências Principais</h4>
+                  <ul class="space-y-1 text-xs text-slate-300 font-mono">
+                    <li class="flex items-center space-x-1.5">
+                      <span class="text-brand-accent">✓</span> <span>Métricas de Velocidade Real (LCP, FID)</span>
+                    </li>
+                    <li class="flex items-center space-x-1.5">
+                      <span class="text-brand-accent">✓</span> <span>Orquestração de Pipelines CI/CD</span>
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">Tecnologias-Chave</h4>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">Lighthouse / Web-Vitals</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">GitHub Actions</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">Sentry / APM</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Métricas -->
+            <div class="lg:col-span-4 bg-slate-950/80 p-5 rounded-xl border border-slate-800 flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] font-mono text-slate-500 uppercase">Impacto Salarial Estimado</span>
+                <div class="text-xl font-mono font-bold text-white mt-1">R$ 16.000 a R$ 20.000</div>
+              </div>
+              <div class="mt-4 pt-4 border-t border-slate-850">
+                <span class="text-[10px] font-mono text-slate-500 uppercase">Nível Profissional</span>
+                <div class="text-sm font-semibold text-brand-accent mt-1">Web Performance Architect / Lead</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASSO 4 -->
+        <div class="relative pl-8 sm:pl-12 group">
+          <span class="absolute -left-[17px] top-1.5 flex h-8 w-8 items-center justify-center rounded-full bg-slate-900 border-2 border-slate-700 text-xs font-mono font-bold text-slate-400 group-hover:border-brand-cyan group-hover:text-brand-cyan transition-all duration-300">
+            4
+          </span>
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 bg-brand-card/30 p-6 sm:p-8 rounded-2xl border border-slate-800/80 hover:border-brand-cyan/40 transition-all duration-300">
+            <!-- Texto Descritivo -->
+            <div class="lg:col-span-8 space-y-4">
+              <div class="text-xs font-mono text-brand-cyan uppercase tracking-wider">Fase de Visão Executiva</div>
+              <h3 class="text-2xl font-bold text-white">Integração com Produto + IA Estratégica</h3>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Guie a Inteligência Artificial estrategicamente, acelerando validações de ecrã e protótipos sem descurar as boas práticas de engenharia e acessibilidade universal.
+              </p>
+              
+              <div class="grid grid-cols-2 gap-4 pt-2">
+                <div>
+                  <h4 class="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">Competências Principais</h4>
+                  <ul class="space-y-1 text-xs text-slate-300 font-mono">
+                    <li class="flex items-center space-x-1.5">
+                      <span class="text-brand-cyan">✓</span> <span>Aceleração Cognitiva com IA</span>
+                    </li>
+                    <li class="flex items-center space-x-1.5">
+                      <span class="text-brand-cyan">✓</span> <span>Design Systems Coerentes</span>
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="text-xs font-mono text-slate-400 uppercase tracking-wider mb-2">Tecnologias-Chave</h4>
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">IA APIs / LLMs</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">Figma Tokens</span>
+                    <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-900 text-slate-300 border border-slate-800">Acessibilidade WCAG</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Métricas -->
+            <div class="lg:col-span-4 bg-slate-950/80 p-5 rounded-xl border border-slate-800 flex flex-col justify-between">
+              <div>
+                <span class="text-[10px] font-mono text-slate-500 uppercase">Impacto Salarial Estimado</span>
+                <div class="text-xl font-mono font-bold text-white mt-1">R$ 20.000 a R$ 30.000+</div>
+              </div>
+              <div class="mt-4 pt-4 border-t border-slate-850">
+                <span class="text-[10px] font-mono text-slate-500 uppercase">Nível Profissional</span>
+                <div class="text-sm font-semibold text-brand-cyan mt-1">Tech Lead / Principal Front-End</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. MAPEAMENTO DE CARGOS -->
+  <section id="cargos" class="py-24 relative border-t border-slate-900 bg-brand-dark">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
+          Mapeamento dos Cargos Mais Cobiçados
+        </h2>
+        <p class="text-slate-400 mt-4 text-sm sm:text-base">
+          O mercado procura competências orientadas para a verdadeira engenharia técnica. Saiba onde se situam as oportunidades de topo.
+        </p>
+      </div>
+
+      <!-- Grelha de Cargos -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- CARGO 1 -->
+        <div class="p-6 rounded-2xl bg-slate-950/50 border border-slate-800 hover:border-brand-cyan/60 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono text-brand-cyan uppercase tracking-wider">Código & Arquitetura</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-brand-cyan/10 text-brand-cyan border border-brand-cyan/20">Elite Técnica</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">Engenheiro de Software Front-End</h3>
+            <p class="text-slate-400 text-xs leading-relaxed mb-4">
+              Responsável pelo planeamento técnico global da aplicação, desde a arquitetura de fluxos até ao fluxo contínuo de publicação sem atritos.
+            </p>
+            <div class="space-y-2 pt-4 border-t border-slate-900">
+              <div class="text-xs"><span class="text-brand-cyan font-bold">Stack Esperada:</span> Next.js, TypeScript avançado, Monorepos.</div>
+              <div class="text-xs"><span class="text-brand-cyan font-bold">Impacto Comercial:</span> Estabilidade e velocidade de colocação de funcionalidades críticas no mercado.</div>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-900 flex justify-between items-center text-xs font-mono">
+            <span class="text-slate-500">Média Salarial</span>
+            <span class="text-white font-bold">R$ 15.000 / mês</span>
+          </div>
+        </div>
+
+        <!-- CARGO 2 -->
+        <div class="p-6 rounded-2xl bg-slate-950/50 border border-slate-800 hover:border-brand-purple/60 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono text-brand-purple uppercase tracking-wider">Liderança & Visão</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-brand-purple/10 text-brand-purple border border-brand-purple/20">Estratégico</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">Tech Lead (Líder Técnico)</h3>
+            <p class="text-slate-400 text-xs leading-relaxed mb-4">
+              O facilitador técnico que define diretrizes de boa convivência técnica da equipa e serve de elo entre Engenharia de IA e o Gestor de Produto.
+            </p>
+            <div class="space-y-2 pt-4 border-t border-slate-900">
+              <div class="text-xs"><span class="text-brand-purple font-bold">Stack Esperada:</span> Arquitetura distribuída, Gestão Técnica, IA como suporte à equipa.</div>
+              <div class="text-xs"><span class="text-brand-purple font-bold">Impacto Comercial:</span> Redução do tempo de integração de novos elementos e prevenção de débitos técnicos.</div>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-900 flex justify-between items-center text-xs font-mono">
+            <span class="text-slate-500">Média Salarial</span>
+            <span class="text-white font-bold">R$ 18.000 / mês</span>
+          </div>
+        </div>
+
+        <!-- CARGO 3 -->
+        <div class="p-6 rounded-2xl bg-slate-950/50 border border-slate-800 hover:border-brand-accent/60 transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-mono text-brand-accent uppercase tracking-wider">Altíssima Escala</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-brand-accent/10 text-brand-accent border border-brand-accent/20">Foco em Performance</span>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-3">Especialista em Performance Web</h3>
+            <p class="text-slate-400 text-xs leading-relaxed mb-4">
+              Atua focado em grandes plataformas de tráfego intenso (como grandes retalhistas e portais globais).
+            </p>
+            <div class="space-y-2 pt-4 border-t border-slate-900">
+              <div class="text-xs"><span class="text-brand-accent font-bold">Stack Esperada:</span> Core Web Vitals, CDN Optimization, WebAssembly, Edge Caching.</div>
+              <div class="text-xs"><span class="text-brand-accent font-bold">Impacto Comercial:</span> Menos tempo de espera traduz-se em taxas de conversão substancialmente mais elevadas.</div>
+            </div>
+          </div>
+          <div class="mt-6 pt-4 border-t border-slate-900 flex justify-between items-center text-xs font-mono">
+            <span class="text-slate-500">Média Salarial</span>
+            <span class="text-white font-bold">R$ 22.000 / mês</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. IMPACTO EMOCIONAL -->
+  <section id="impacto" class="py-24 relative overflow-hidden bg-slate-950">
+    <div class="absolute inset-0 bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:24px_24px] opacity-10 pointer-events-none"></div>
+    <div class="absolute top-1/2 left-1/2 w-[500px] h-[500px] bg-brand-highlight/5 rounded-full filter blur-[150px] -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        
+        <!-- O Perigo de Estagnar -->
+        <div class="p-8 rounded-2xl bg-slate-900/40 border border-slate-800/80 space-y-6 relative overflow-hidden">
+          <div class="absolute top-0 right-0 w-16 h-16 bg-brand-highlight/10 rounded-full blur-xl"></div>
+          <div class="inline-flex items-center space-x-2 text-brand-highlight font-mono text-xs uppercase tracking-wider">
+            <span>● Zona de Declínio Profissional</span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-bold text-white">
+            O que acontece com quem continua apenas a executar código básico?
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Continuar focado na reprodução mecânica de interfaces triviais torna-o vulnerável à rápida automação e à forte pressão concorrencial de perfis juniores.
+          </p>
+          <ul class="space-y-3 text-xs font-mono text-slate-300">
+            <li class="flex items-start space-x-2">
+              <span class="text-brand-highlight">✕</span>
+              <span><strong>Comoditização:</strong> Redução sistemática do valor oferecido pelo seu esforço operacional.</span>
+            </li>
+            <li class="flex items-start space-x-2">
+              <span class="text-brand-highlight">✕</span>
+              <span><strong>Substituição:</strong> Motores de IA geram componentes visuais equivalentes em milissegundos.</span>
+            </li>
+            <li class="flex items-start space-x-2">
+              <span class="text-brand-highlight">✕</span>
+              <span><strong>Estagnação:</strong> Ausência de contribuição estratégica bloqueia promoções para cargos seniores.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- A Ascensão Sugerida -->
+        <div class="p-8 rounded-2xl bg-gradient-to-br from-brand-card to-slate-900 border border-brand-purple/30 space-y-6 relative overflow-hidden">
+          <div class="absolute -top-12 -right-12 w-48 h-48 bg-brand-cyan/10 rounded-full blur-3xl"></div>
+          <div class="inline-flex items-center space-x-2 text-brand-cyan font-mono text-xs uppercase tracking-wider">
+            <span>🚀 Zona de Alta Ascensão</span>
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-bold text-white">
+            O que acontece com quem domina engenharia, arquitetura e liderança?
+          </h3>
+          <p class="text-slate-300 text-sm leading-relaxed">
+            Profissionais competentes no desenho de sistemas robustos e no controlo fino de performance convertem a IA num parceiro multiplicador da sua eficiência.
+          </p>
+          <ul class="space-y-3 text-xs font-mono text-slate-200">
+            <li class="flex items-start space-x-2">
+              <span class="text-brand-cyan">✓</span>
+              <span><strong>Acesso Global:</strong> Capacidade de colaborar em projetos e fintechs internacionais de alto nível.</span>
+            </li>
+            <li class="flex items-start space-x-2">
+              <span class="text-brand-cyan">✓</span>
+              <span><strong>Independência Técnica:</strong> Inteligências Artificiais servem de auxiliares na automatização do seu fluxo diário.</span>
+            </li>
+            <li class="flex items-start space-x-2">
+              <span class="text-brand-cyan">✓</span>
+              <span><strong>Visão Executiva:</strong> Trabalho direto com as lideranças de produto, arquitetura e negócio.</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. CTA — PÓS-GRADUAÇÃO MIT EM ENGENHARIA FRONT-END COM IA (Simplificado sem Formulário) -->
+  <section id="cta" class="py-24 relative overflow-hidden bg-gradient-to-b from-brand-dark to-slate-950">
+    <!-- Efeitos de iluminação ambiente -->
+    <div class="absolute top-1/2 left-1/2 w-[700px] h-[700px] bg-brand-purple/10 rounded-full filter blur-[150px] -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="p-8 sm:p-12 md:p-16 rounded-3xl bg-slate-950/80 border border-brand-purple/30 backdrop-blur-xl shadow-2xl relative overflow-hidden text-center max-w-4xl mx-auto">
+        <!-- Linha decorativa superior -->
+        <div class="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-brand-cyan via-brand-purple to-brand-accent"></div>
+        
+        <div class="space-y-8">
+          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-purple/20 border border-brand-purple/40 text-xs font-mono text-brand-purple uppercase tracking-wider mx-auto">
+            <span>Aceleração Prática Definitiva</span>
+          </div>
+          
+          <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+            Pós-Graduação MIT em Engenharia Front-End com IA da Faculdade Infnet
+          </h2>
+          
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-3xl mx-auto">
+            Subir estes degraus de forma autónoma com conteúdos dispersos na internet pode exigir anos de esforço sem garantias. Este programa prático e focado ajuda-o a dominar as metodologias exigidas pelas principais empresas globais de tecnologia.
+          </p>
+
+          <!-- Benefícios organizados de forma equilibrada -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 py-6 border-y border-slate-800/80 text-left max-w-4xl mx-auto">
+            <div class="space-y-1">
+              <h4 class="text-xs font-mono font-bold text-brand-cyan uppercase">8 Projetos Reais</h4>
+              <p class="text-[11px] text-slate-400">Portfólio prático de valor imediato, sem TCC convencional.</p>
+            </div>
+            <div class="space-y-1">
+              <h4 class="text-xs font-mono font-bold text-brand-cyan uppercase">Aulas 100% ao Vivo</h4>
+              <p class="text-[11px] text-slate-400">Sessões Live dinâmicas com profissionais ativos na indústria.</p>
+            </div>
+            <div class="space-y-1">
+              <h4 class="text-xs font-mono font-bold text-brand-cyan uppercase">Diploma em 1 Ano</h4>
+              <p class="text-[11px] text-slate-400">Formação estruturada e intensiva por blocos temáticos.</p>
+            </div>
+            <div class="space-y-1">
+              <h4 class="text-xs font-mono font-bold text-brand-cyan uppercase">Tradição & Qualidade</h4>
+              <p class="text-[11px] text-slate-400">Instituição com nota máxima regulamentar reconhecida pelo MEC.</p>
+            </div>
+          </div>
+
+          <!-- Botão CTA Principal e Direto -->
+          <div class="pt-4 flex flex-col items-center justify-center space-y-3">
+            <a href="https://posgraduacao.infnet.edu.br/ead/curso-de-front-end-engineering/" 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="inline-flex items-center justify-center px-10 py-5 rounded-xl bg-gradient-to-r from-brand-accent via-brand-purple to-brand-cyan text-white text-sm font-mono font-bold uppercase tracking-wider hover:opacity-90 active:scale-95 transition-all duration-300 shadow-xl shadow-brand-purple/25 hover:shadow-brand-cyan/25 glow-purple">
+              <span>Inscreva-se ou Saiba Mais</span>
+              <svg class="w-5 h-5 ml-2.5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+            <span class="text-[10px] font-mono text-slate-500 uppercase tracking-widest">Aceda à página oficial do curso</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 8. FECHO -->
+  <footer class="py-16 relative border-t border-slate-900 bg-brand-dark">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+      <div class="flex justify-center mb-4">
+        <div class="w-12 h-1 bg-gradient-to-r from-brand-cyan to-brand-purple rounded-full"></div>
+      </div>
+      
+      <p class="text-xl sm:text-2xl font-extrabold italic text-slate-200 leading-relaxed font-mono">
+        “O mercado não recompensa quem apenas escreve código. Ele recompensa quem projeta o futuro da tecnologia.”
+      </p>
+
+      <div class="text-xs text-slate-500 font-mono uppercase tracking-widest pt-4">
+        © 2026 Faculdade Infnet MIT. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts Utilitários -->
+  <script>
+    // Atualização em tempo real da barra de leitura conforme o scroll do ecrã
+    window.addEventListener('scroll', () => {
+      const winScroll = document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      document.getElementById('progress-bar').style.width = scrolled + '%';
+    });
+  </script>
+</body>
+</html>
